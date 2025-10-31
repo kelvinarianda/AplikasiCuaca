@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <link rel="stylesheet" href="/css/style.css">
+    {{>head title="Aplikasi Cek Cuaca"}}
+<body>
+    <div class="main-content">
+        {{>header}}
+        
+        <h1 class="app-title">Cek Cuaca</h1>
+        <p class="app-subtitle">Gunakan website ini untuk menemukan informasi cuaca!</p>
+        
+        <form class="weather-form">
+            <div class="input-group">
+                <input placeholder="Masukan lokasi" id="input-lokasi">
+            </div>
+            <button type="submit" class="search-btn">Cari</button>
+        </form>
+        
+        <div class="message-container">
+            <p id="pesan-1"></p>
+            <p id="pesan-2"></p>
+        </div>
+    </div>
+    {{>footer}}
+    
+    <script src="/js/app.js"></script>
+</body>
+</html>

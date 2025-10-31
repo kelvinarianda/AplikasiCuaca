@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html>
+    <link rel="stylesheet" href="/css/style.css">
+    {{>head title="Bantuan & FAQ"}}
+<body>
+    <div class="main-content">
+        {{>header}}
+        
+        <div class="help-container">
+            <div class="help-hero">
+                <h1>Pusat Bantuan</h1>
+                <p class="hero-subtitle">Temukan jawaban untuk pertanyaan umum tentang aplikasi Cek Cuaca dan teknologi yang digunakan</p>
+            </div>
+
+            <!-- Search Section -->
+            <div class="search-section">
+                <div class="search-box">
+                    <input type="text" id="search-faq" placeholder="Cari pertanyaan atau topik...">
+                    <button onclick="searchFAQ()" class="search-btn">
+                        <span class="search-icon">🔍</span>
+                        Cari
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quick Navigation -->
+            <div class="quick-nav">
+                <a href="#basic-usage" class="nav-link">Penggunaan Dasar</a>
+                <a href="#api-info" class="nav-link">Informasi API</a>
+                <a href="#technical" class="nav-link">Teknis</a>
+                <a href="#support" class="nav-link">Bantuan</a>
+            </div>
+
+            <!-- FAQ Sections -->
+            <div class="faq-sections">
+                
+                <!-- Basic Usage Section -->
+                <section id="basic-usage" class="faq-section">
+                    <h2>🎯 Penggunaan Dasar Aplikasi</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(1)">
+                            <span>Halaman ini digunakan untuk apa?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-1">
+                            <p><strong>Aplikasi Cek Cuaca</strong> adalah platform web yang dirancang untuk memberikan informasi cuaca real-time dan akurat untuk berbagai lokasi di seluruh dunia. Fungsi utamanya meliputi:</p>
+                            <ul>
+                                <li>🔍 <strong>Pencarian Cuaca</strong> - Cari informasi cuaca berdasarkan nama kota atau lokasi</li>
+                                <li>📊 <strong>Data Lengkap</strong> - Tampilkan suhu, kelembaban, tekanan udara, kecepatan angin, dan kondisi cuaca</li>
+                                <li>🌍 <strong>Cakupan Global</strong> - Mendukung pencarian cuaca untuk kota-kota di seluruh dunia</li>
+                                <li>📱 <strong>Responsive Design</strong> - Dapat diakses optimal dari desktop, tablet, maupun smartphone</li>
+                                <li>⚡ <strong>Real-time Updates</strong> - Data cuaca diperbarui secara berkala</li>
+                            </ul>
+                            <p>Aplikasi ini sangat berguna untuk perencanaan aktivitas harian, perjalanan, atau kebutuhan informasi cuaca lainnya.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(2)">
+                            <span>Bagaimana cara menggunakan aplikasi ini?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-2">
+                            <p>Berikut langkah-langkah menggunakan aplikasi Cek Cuaca:</p>
+                            <ol>
+                                <li><strong>Buka Halaman Utama</strong> - Akses halaman utama aplikasi</li>
+                                <li><strong>Masukkan Lokasi</strong> - Ketik nama kota atau lokasi yang ingin dicek cuacanya di kolom pencarian</li>
+                                <li><strong>Cari</strong> - Klik tombol "Cari" atau tekan Enter</li>
+                                <li><strong>Lihat Hasil</strong> - Informasi cuaca akan ditampilkan secara lengkap</li>
+                                <li><strong>Jelajahi Fitur</strong> - Gunakan menu navigasi untuk mengakses halaman Tentang dan Bantuan</li>
+                            </ol>
+                            <div class="tip-box">
+                                <strong>💡 Tips:</strong> Gunakan nama kota dalam bahasa Inggris untuk hasil yang lebih akurat (contoh: "Jakarta" bukan "DKI Jakarta")
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(3)">
+                            <span>Apakah aplikasi ini gratis?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-3">
+                            <p>Ya, aplikasi Cek Cuaca sepenuhnya <strong>gratis</strong> untuk digunakan. Tidak ada biaya berlangganan, pembayaran tersembunyi, atau batasan fitur untuk pengguna biasa.</p>
+                            <div class="feature-comparison">
+                                <div class="feature-free">
+                                    <h4>✅ Fitur Gratis</h4>
+                                    <ul>
+                                        <li>Pencarian cuaca tanpa batas</li>
+                                        <li>Data cuaca real-time</li>
+                                        <li>Akses dari semua perangkat</li>
+                                        <li>Update data berkala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- API Information Section -->
+                <section id="api-info" class="faq-section">
+                    <h2>🔧 Informasi Teknologi & API</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(4)">
+                            <span>Apa itu API?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-4">
+                            <p><strong>API (Application Programming Interface)</strong> adalah sekumpulan aturan dan protokol yang memungkinkan aplikasi atau komponen software untuk berkomunikasi satu sama lain.</p>
+                            
+                            <div class="analogy-box">
+                                <h4>🍽️ Analogi Restoran:</h4>
+                                <p>Bayangkan API seperti pelayan di restoran:</p>
+                                <ul>
+                                    <li><strong>Anda (Client)</strong> - Pelanggan yang memesan makanan</li>
+                                    <li><strong>Menu (API Documentation)</strong> - Daftar makanan yang bisa dipesan</li>
+                                    <li><strong>Pelayan (API)</strong> - Penerima pesanan dan penghubung ke dapur</li>
+                                    <li><strong>Dapur (Server)</strong> - Penyedia makanan/data</li>
+                                    <li><strong>Makanan (Data)</strong> - Hasil yang dikembalikan ke pelanggan</li>
+                                </ul>
+                            </div>
+
+                            <p>Dalam konteks web development, API memungkinkan:</p>
+                            <ul>
+                                <li><strong>Komunikasi Data</strong> - Pertukaran data antara client dan server</li>
+                                <li><strong>Integrasi Sistem</strong> - Menghubungkan aplikasi yang berbeda</li>
+                                <li><strong>Reusability</strong> - Menggunakan fungsi yang sudah ada tanpa membuat dari nol</li>
+                                <li><strong>Scalability</strong> - Mudah mengembangkan fitur tanpa mengubah struktur utama</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(5)">
+                            <span>API apa yang digunakan dalam aplikasi ini?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-5">
+                            <p>Aplikasi Cek Cuaca menggunakan <strong>Weatherstack API</strong> sebagai penyedia data cuaca utama.</p>
+                            
+                            <div class="api-details">
+                                <div class="api-feature">
+                                    <h4>🌤️ Weatherstack API</h4>
+                                    <p><strong>Weatherstack</strong> menyediakan data cuaca real-time, historis, dan forecast untuk lokasi di seluruh dunia.</p>
+                                    
+                                    <div class="feature-grid">
+                                        <div class="feature-item">
+                                            <span class="feature-icon">⚡</span>
+                                            <div>
+                                                <strong>Real-time Data</strong>
+                                                <p>Update cuaca setiap jam</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-item">
+                                            <span class="feature-icon">🌍</span>
+                                            <div>
+                                                <strong>Global Coverage</strong>
+                                                <p>Seluruh kota dunia</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-item">
+                                            <span class="feature-icon">📊</span>
+                                            <div>
+                                                <strong>Data Lengkap</strong>
+                                                <p>Suhu, kelembaban, angin, dll</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-item">
+                                            <span class="feature-icon">🔒</span>
+                                            <div>
+                                                <strong>HTTPS Secure</strong>
+                                                <p>Koneksi aman terenkripsi</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p><strong>Contoh API Call:</strong></p>
+                            <div class="code-example">
+                                <code>GET https://api.weatherstack.com/current?access_key=YOUR_ACCESS_KEY&query=Jakarta</code>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(6)">
+                            <span>Apa itu RESTful API? Jelaskan dengan contoh</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-6">
+                            <p><strong>RESTful API</strong> adalah arsitektur API yang mengikuti prinsip-prinsip REST (Representational State Transfer). RESTful menggunakan HTTP protocol dan metode standar untuk operasi data.</p>
+
+                            <div class="architecture-diagram">
+                                <h4>🏗️ Arsitektur RESTful API</h4>
+                                <div class="diagram">
+                                    <div class="diagram-item client">Client (Browser/Mobile)</div>
+                                    <div class="diagram-arrow">↓ HTTP Request ↑</div>
+                                    <div class="diagram-item server">RESTful API Server</div>
+                                    <div class="diagram-arrow">↓ Query ↑</div>
+                                    <div class="diagram-item database">Database</div>
+                                </div>
+                            </div>
+
+                            <h4>📋 Karakteristik RESTful API:</h4>
+                            <div class="rest-principles">
+                                <div class="principle">
+                                    <strong>1. Stateless</strong>
+                                    <p>Setiap request mengandung semua informasi yang diperlukan</p>
+                                </div>
+                                <div class="principle">
+                                    <strong>2. Client-Server</strong>
+                                    <p>Pemisahan concern antara client dan server</p>
+                                </div>
+                                <div class="principle">
+                                    <strong>3. Cacheable</strong>
+                                    <p>Response dapat di-cache untuk performa</p>
+                                </div>
+                                <div class="principle">
+                                    <strong>4. Uniform Interface</strong>
+                                    <p>Antarmuka yang konsisten dan standar</p>
+                                </div>
+                                <div class="principle">
+                                    <strong>5. Layered System</strong>
+                                    <p>Architecture berlapis untuk scalability</p>
+                                </div>
+                            </div>
+
+                            <h4>🔧 HTTP Methods dalam REST:</h4>
+                            <div class="http-methods">
+                                <div class="method get">
+                                    <strong>GET</strong>
+                                    <span>Mengambil data</span>
+                                </div>
+                                <div class="method post">
+                                    <strong>POST</strong>
+                                    <span>Membuat data baru</span>
+                                </div>
+                                <div class="method put">
+                                    <strong>PUT</strong>
+                                    <span>Update data lengkap</span>
+                                </div>
+                                <div class="method patch">
+                                    <strong>PATCH</strong>
+                                    <span>Update sebagian data</span>
+                                </div>
+                                <div class="method delete">
+                                    <strong>DELETE</strong>
+                                    <span>Menghapus data</span>
+                                </div>
+                            </div>
+
+                            <h4>📝 Contoh Implementasi dalam Aplikasi Cuaca:</h4>
+                            <div class="code-example">
+                                <pre><code>// GET - Mendapatkan data cuaca
+GET /api/weather/Jakarta
+
+// Response
+{
+  "location": "Jakarta, Indonesia",
+  "temperature": 32,
+  "humidity": 75,
+  "condition": "Partly cloudy",
+  "wind_speed": 15
+}</code></pre>
+                            </div>
+
+                            <div class="comparison-table">
+                                <h4>📊 Perbandingan Arsitektur API:</h4>
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Framework</th>
+                                            <th>Protokol</th>
+                                            <th>Kompleksitas</th>
+                                            <th>Use Case</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>RESTful</strong></td>
+                                            <td>HTTP/HTTPS</td>
+                                            <td>Sedang</td>
+                                            <td>Web APIs, Mobile Apps</td>
+                                        </tr>
+                                        <tr>
+                                            <td>SOAP</td>
+                                            <td>HTTP, SMTP</td>
+                                            <td>Tinggi</td>
+                                            <td>Enterprise, Banking</td>
+                                        </tr>
+                                        <tr>
+                                            <td>GraphQL</td>
+                                            <td>HTTP/HTTPS</td>
+                                            <td>Tinggi</td>
+                                            <td>Complex Queries, Real-time</td>
+                                        </tr>
+                                        <tr>
+                                            <td>gRPC</td>
+                                            <td>HTTP/2</td>
+                                            <td>Tinggi</td>
+                                            <td>Microservices, Internal APIs</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Technical Section -->
+                <section id="technical" class="faq-section">
+                    <h2>⚙️ Informasi Teknis</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(7)">
+                            <span>Data cuaca dari mana yang digunakan?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-7">
+                            <p>Aplikasi menggunakan <strong>Weatherstack API</strong> yang mengumpulkan data dari:</p>
+                            <ul>
+                                <li>🌤️ <strong>Stasiun Cuaca Lokal</strong> - Jaringan stasiun cuaca di berbagai negara</li>
+                                <li>🛰️ <strong>Satelit Cuaca</strong> - Data dari satelit cuaca global</li>
+                                <li>📡 <strong>Radar Cuaca</strong> - Sistem radar untuk monitoring presipitasi</li>
+                                <li>🌊 <strong>Buoy Data</strong> - Data dari buoy di lautan untuk cuaca maritim</li>
+                            </ul>
+                            <p>Data diperbarui secara berkala untuk memastikan keakuratan informasi cuaca.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(8)">
+                            <span>Seberapa akurat data cuaca yang diberikan?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq-8">
+                            <p>Data cuaca memiliki tingkat akurasi yang tinggi dengan karakteristik:</p>
+                            <div class="accuracy-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">95%</span>
+                                    <span class="metric-label">Akurasi Suhu</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">90%</span>
+                                    <span class="metric-label">Akurasi Kondisi</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">85%</span>
+                                    <span class="metric-label">Prediksi Hujan</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">±1 Jam</span>
+                                    <span class="metric-label">Update Interval</span>
+                                </div>
+                            </div>
+                            <p><strong>Catatan:</strong> Kondisi cuaca dapat berubah dengan cepat, terutama di daerah dengan cuaca yang tidak menentu. Data yang ditampilkan merupakan prediksi terbaik berdasarkan informasi terkini.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Contact Support Section -->
+            <div id="support" class="contact-support">
+                <div class="support-header">
+                    <h3>📞 Butuh Bantuan Lebih Lanjut?</h3>
+                    <p>Tim support kami siap membantu Anda 24/7</p>
+                </div>
+                
+                <div class="support-options">
+                    <div class="support-card">
+                        <div class="support-icon">💬</div>
+                        <h4>Live Chat Support</h4>
+                        <p>Dapatkan bantuan real-time dari tim technical support</p>
+                        <button class="support-btn" onclick="openLiveChat()">Mulai Chat</button>
+                    </div>
+                    
+                    <div class="support-card">
+                        <div class="support-icon">📧</div>
+                        <h4>Email Support</h4>
+                        <p>Kirim pertanyaan detail dan dapatkan respon dalam 24 jam</p>
+                        <button class="support-btn" onclick="sendEmail()">Kirim Email</button>
+                    </div>
+                    
+                    <div class="support-card">
+                        <div class="support-icon">📚</div>
+                        <h4>Dokumentasi Lengkap</h4>
+                        <p>Akses panduan lengkap dan tutorial penggunaan</p>
+                        <button class="support-btn" onclick="openDocumentation()">Baca Docs</button>
+                    </div>
+                    
+                    <div class="support-card">
+                        <div class="support-icon">🐛</div>
+                        <h4>Laporkan Bug</h4>
+                        <p>Bantu kami meningkatkan aplikasi dengan melaporkan masalah</p>
+                        <button class="support-btn" onclick="reportBug()">Laporkan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {{>footer}}
+
+    <script>
+        // FAQ Toggle Function
+        function toggleFAQ(id) {
+            const answer = document.getElementById('faq-' + id);
+            const toggle = answer.previousElementSibling.querySelector('.faq-toggle');
+            const allAnswers = document.querySelectorAll('.faq-answer');
+            const allToggles = document.querySelectorAll('.faq-toggle');
+            
+            // Close all other FAQs
+            allAnswers.forEach((ans, index) => {
+                if (ans.id !== 'faq-' + id) {
+                    ans.style.display = 'none';
+                    allToggles[index].textContent = '+';
+                }
+            });
+            
+            // Toggle current FAQ
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+                toggle.textContent = '+';
+            } else {
+                answer.style.display = 'block';
+                toggle.textContent = '-';
+                answer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+
+        // Search FAQ Function
+        function searchFAQ() {
+            const searchTerm = document.getElementById('search-faq').value.toLowerCase();
+            const faqItems = document.querySelectorAll('.faq-item');
+            let foundResults = false;
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question span:first-child').textContent.toLowerCase();
+                const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+                
+                if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                    item.style.display = 'block';
+                    foundResults = true;
+                    
+                    // Highlight search term
+                    if (searchTerm) {
+                        const questionElement = item.querySelector('.faq-question span:first-child');
+                        const answerElement = item.querySelector('.faq-answer');
+                        
+                        const regex = new RegExp(searchTerm, 'gi');
+                        questionElement.innerHTML = questionElement.textContent.replace(regex, match => `<mark>${match}</mark>`);
+                        answerElement.innerHTML = answerElement.textContent.replace(regex, match => `<mark>${match}</mark>`);
+                    }
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+            
+            // Show no results message
+            const noResults = document.getElementById('no-results') || createNoResultsElement();
+            if (!foundResults && searchTerm) {
+                noResults.style.display = 'block';
+            } else {
+                noResults.style.display = 'none';
+            }
+        }
+
+        function createNoResultsElement() {
+            const noResults = document.createElement('div');
+            noResults.id = 'no-results';
+            noResults.className = 'no-results';
+            noResults.innerHTML = '<p>😞 Tidak ditemukan hasil untuk pencarian Anda. Coba kata kunci lain.</p>';
+            document.querySelector('.faq-sections').appendChild(noResults);
+            return noResults;
+        }
+
+        // Enter key support for search
+        document.getElementById('search-faq').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                searchFAQ();
+            }
+        });
+
+        // Support button functions
+        function openLiveChat() {
+            alert('Fitur Live Chat akan segera tersedia!');
+        }
+
+        function sendEmail() {
+            window.location.href = 'mailto:support@cekcuaca.com?subject=Bantuan Aplikasi Cek Cuaca';
+        }
+
+        function openDocumentation() {
+            alert('Dokumentasi lengkap akan segera tersedia!');
+        }
+
+        function reportBug() {
+            window.location.href = 'mailto:bugs@cekcuaca.com?subject=Laporan Bug Aplikasi Cek Cuaca';
+        }
+
+        // Initialize - close all FAQs on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const allAnswers = document.querySelectorAll('.faq-answer');
+            allAnswers.forEach(answer => {
+                answer.style.display = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
